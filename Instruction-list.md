@@ -1,6 +1,10 @@
 int math operations = (+=, -=, *=, /=, %=, |=, &=, +, -, *, /, %, |, &, !)
+
 float math operations = (+=, -=, *=, /=, +, -, *, /, !)
+
 each type = (u64, 64, double, u32, 32, float, u16, 16, u8, 8)
+
+***
 
 This is human-readable instruction list
 + 0 - no operation
