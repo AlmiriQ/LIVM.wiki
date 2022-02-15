@@ -19,4 +19,4 @@ CODE:
   OPCODE 1 ARG1 // 1 arg
   OPCODE 0 // no args
 ```
-[human-readable instruction list](list)
+[human-readable instruction list](https://github.com/AlmiriQ/LIVM/wiki/Instruction-list)
