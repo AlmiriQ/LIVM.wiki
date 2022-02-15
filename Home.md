@@ -12,8 +12,11 @@ deleteVM(&vm); // free memory
 deleteVM(runVM(loadRAM(createVM(256), vmram, sizeof vmram / sizeof(uint64_t)))); // the same as code above but in 1 line
 ```
 ## Instructions and operation codes
+```
 CODE:
   OPCODE ARGC ARG1 ARG2 ... // any instruction can have 0-8 args
   OPCODE 2 ARG1 ARG2 // 2 args
   OPCODE 1 ARG1 // 1 arg
   OPCODE 0 // no args
+```
+[human-readable instruction list](list)
